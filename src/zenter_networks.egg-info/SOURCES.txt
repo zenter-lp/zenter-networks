@@ -1,0 +1,14 @@
+LICENSE
+README.md
+pyproject.toml
+src/zenter_networks/MORE_SQUARE.PY
+src/zenter_networks/__init__.py
+src/zenter_networks/bear.py
+src/zenter_networks/fitness_scores.py
+src/zenter_networks/get_from_data_network.py
+src/zenter_networks/save_neuro_networks.py
+src/zenter_networks.egg-info/PKG-INFO
+src/zenter_networks.egg-info/SOURCES.txt
+src/zenter_networks.egg-info/dependency_links.txt
+src/zenter_networks.egg-info/entry_points.txt
+src/zenter_networks.egg-info/top_level.txt

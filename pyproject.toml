@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "zenter-networks"
+version = "0.1.2"
+description = "A Python neural network and evolution library"
+readme = "README.md"
+requires-python = ">=3.10"
+
+authors = [
+    {name = "Luke Porteous", email = "25541@mynsb.school" },
+    {name = "Zenter"},
+    {name = "Rowan Westland-Brown"}
+]
+
+dependencies = []
+
+license = "MIT"
+license-files = ["LICENSE"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[project.scripts]
+bear = "zenter_networks.bear:bear"
+Pet_Square = "zenter_networks.Pet_Square:Pet_Square"
+MORE_SQUARE = "zenter_networks.MORE_SQUARE:MORE_SQUARE"

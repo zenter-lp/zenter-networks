@@ -1,0 +1,4 @@
+[console_scripts]
+MORE_SQUARE = zenter_networks.MORE_SQUARE:MORE_SQUARE
+Pet_Square = zenter_networks.Pet_Square:Pet_Square
+bear = zenter_networks.bear:bear
